@@ -10,4 +10,12 @@ export class HomePage {
 
   constructor() {}
 
+  linguagem="";
+  linguagemEscolhida="";
+
+  selecionarLinguagem(){
+    this.linguagemEscolhida="vc escolheu " + this.linguagem;
+  }
+
+
 }

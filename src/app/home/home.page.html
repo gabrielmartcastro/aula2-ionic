@@ -7,14 +7,12 @@
 </ion-header>
 
 <ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+  <ion-radio-group value="c" [(ngModel)]="linguagem">
+    <ion-radio value="c">C</ion-radio><br />
+    <ion-radio value="py">Python</ion-radio><br />
+    <ion-radio value="java">Java</ion-radio><br />
+  </ion-radio-group>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <ion-button expand="block" (click)="selecionarLinguagem()">Selecionar Linguagem</ion-button>
+  <ion-label>{{linguagemEscolhida}}</ion-label>
 </ion-content>
